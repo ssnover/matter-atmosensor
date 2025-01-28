@@ -1,0 +1,21 @@
+[package]
+name = "matter-atmosensor"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+embassy-executor = { version = "0.7", features = ["task-arena-size-20480"] }
+embassy-time = "0.4.0"
+esp-backtrace = { version = "0.15.0", features = ["esp32c3", "exception-handler", "panic-handler", "println"] }
+esp-hal = { version = "0.23.1", features = ["esp32c3", "log"] }
+esp-hal-embassy = { version = "0.6", features = ["esp32c3"] }
+esp-println = { version = "0.13.0", features = ["esp32c3", "log"] }
+
+[profile.release]
+codegen-units = 1
+debug = 2
+debug-assertions = true
+incremental = false
+opt-level = 3
+lto = 'fat'
+overflow-checks = false
