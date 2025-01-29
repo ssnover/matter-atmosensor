@@ -629,6 +629,7 @@ version = "0.1.0"
 dependencies = [
  "embassy-executor",
  "embassy-time",
+ "embedded-hal-async",
  "esp-backtrace",
  "esp-hal",
  "esp-hal-embassy",
